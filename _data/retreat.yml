@@ -75,8 +75,8 @@ retreat:
       - { src: "hero-2.webp", m: "hero-2-m.webp" }   # общий кадр зала с лёгким размытием — лица не читаются
       - { src: "hero-3.webp", m: "hero-3-m.webp" }
       - { src: "hero-4.webp", m: "hero-4-m.webp", pos: "50% 60%" }
-    # video: { src: "hero.mp4", mobile: "hero-mobile.mp4", poster: "hero-poster.webp", poster_m: "hero-poster-m.webp" }
-    #        ↑ уберите «#», когда будет клип: файлы в assets/video/ — тогда вместо фото будет видео
+    video: { src: "hero.mp4", mobile: "hero-mobile.mp4", poster: "hero-poster.webp", poster_m: "hero-poster-m.webp" }
+    #        ↑ ролик на первом экране (файлы в assets/video/); поставьте «#» в начале строки — вернутся фото
     lqip:                      # служебное: размытое превью первого фото, пока оно грузится (можно удалить)
       d: "UklGRoAAAABXRUJQVlA4IHQAAACQBQCdASogABIAPu1mqk+ppSOiMBgIATAdiWUAuwAyw8bm5Sq5B/Y0W+OGWw+vQY/PhrwQAAD+4MNGxvN4WhOU24x2tidzJuGQP/Pt2SWVO/Yf0YfnfFQJf1uyJg4kFhT4yngQqTQU2/nA1MF/an0LonEAAA=="
       m: "UklGRpQAAABXRUJQVlA4IIgAAADQBACdASoSACAAPu1qq08ppiOiMBgIATAdiUAWnQFVfUmKNS30KllVClg1soK3gAD9HBLX4FB1FYHJ6n/shMxby5ikopqPTyOPdHUXnBoiRPhe9HMEB8ix23lOPoF4rka7LYEk05jJYZFk4is7wooIiFPWqCDdiJIf43WkL5UpKwIbq2sOEfgA"
