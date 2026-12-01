@@ -18,7 +18,7 @@
 
 site:
   url: "https://georgia.retreatmaster.online/"   # полный адрес сайта, со слешем в конце — нужен для превью ссылки
-  draft: true                  # true — черновик: поисковики сайт не видят, в углу пометка «Черновик для согласования»
+  draft: false                 # false — сайт открыт (запуск регистрации 01.12.2026): без пометки и noindex
   brand:
     name: "Master’s Retreat"
     sub: "Kazbegi · Georgia · 2027"
@@ -408,7 +408,7 @@ pricing:
     - { ru: "Вечерние костры", en: "Evening bonfires" }
     - { ru: "Одно совместное барбекю", en: "One shared barbecue" }
   list:
-    - { ru: "Оплата в течение 10 дней после подтверждения заявки: USDT (сеть TRON или TON) или USDC (сеть Ethereum) — основной способ, без доплаты; банковский перевод в евро — без доплаты; в долларах, рублях, другой валюте и через PayPal — с доплатой 10 % от суммы в евро.", en: "Payment within 10 days of your application being confirmed: USDT (TRON or TON network) or USDC (Ethereum network) — the main way, no surcharge; bank transfer in euros — no surcharge; in US dollars, roubles, another currency or via PayPal — with a 10% surcharge on the euro amount." }
+    - { ru: "Оплата в течение 10 дней после подтверждения заявки: USDT (сеть TRON или TON) или USDC (сеть Ethereum) — основной способ, без доплаты; банковский перевод в евро, в долларах, рублях, другой валюте и через PayPal — с доплатой 10 % от суммы в евро.", en: "Payment within 10 days of your application being confirmed: USDT (TRON or TON network) or USDC (Ethereum network) — the main way, no surcharge; bank transfer in euros, US dollars, roubles, another currency or via PayPal — with a 10% surcharge on the euro amount." }
     - { ru: "Планируется только вживую, без онлайн-трансляции", en: "Planned in person only, no live stream" }
   fine: { ru: "Проживание — отдельно: предоплата 25 % ночей через нас, остальное — отелю на месте. Массаж и дополнительные активности — за отдельную плату.", en: "Accommodation is separate: a 25% prepayment of the nights through us, the rest to the hotel on site. Massage and optional activities are paid separately." }
   stay_hint: { ru: "Проживание в Rooms Kazbegi — от {rooms_from} $ за номер за ночь, плюс НДС 18%. Предоплата 25 % ночей — через нас, остальное — отелю на месте.", en: "Rooms at Rooms Kazbegi — from ${rooms_from} per room per night, plus 18% VAT. A 25% prepayment of the nights goes through us, the rest is paid to the hotel on site." }
@@ -526,11 +526,11 @@ faq:
       - q: { ru: "Как можно оплатить?", en: "How can I pay?" }
         a:
           ru: |
-            **Участие:** в течение 10 дней после подтверждения заявки. Криптовалюта — USDT (сети TRON или TON) или USDC (сеть Ethereum), без доплаты; банковский перевод в евро — без доплаты; в долларах, рублях, другой валюте и через PayPal — с доплатой 10 % от суммы в евро. Реквизиты пришлём после подтверждения заявки.
+            **Участие:** в течение 10 дней после подтверждения заявки. Криптовалюта — USDT (сети TRON или TON) или USDC (сеть Ethereum), без доплаты; банковский перевод в евро, в долларах, рублях, другой валюте и через PayPal — с доплатой 10 % от суммы в евро. Реквизиты пришлём после подтверждения заявки.
 
             **Проживание в Rooms Kazbegi:** предоплата 25 % ночей номера — вместе с оплатой участия, она гарантирует бронь у отеля; при отмене до 11.05.2027 включительно возвращается полностью, позже — нет; остальное — отелю на месте. К цене добавляется НДС 18%.
           en: |
-            **The retreat:** within 10 days of your application being confirmed. Crypto — USDT (TRON or TON network) or USDC (Ethereum network), no surcharge; bank transfer in euros — no surcharge; in US dollars, roubles, another currency or via PayPal — with a 10% surcharge on the euro amount. Payment details are sent once your application is confirmed.
+            **The retreat:** within 10 days of your application being confirmed. Crypto — USDT (TRON or TON network) or USDC (Ethereum network), no surcharge; bank transfer in euros, US dollars, roubles, another currency or via PayPal — with a 10% surcharge on the euro amount. Payment details are sent once your application is confirmed.
 
             **Your room at Rooms Kazbegi:** a prepayment of 25% of the room’s nights together with the retreat fee — it guarantees your booking with the hotel; if you cancel by 11 May 2027 inclusive it is refunded in full, later it is not; the rest is paid to the hotel on site. Plus 18% VAT.
       - q: { ru: "Какие условия частных занятий с Мастером?", en: "What about private sessions with the Master?" }
@@ -631,8 +631,8 @@ footer:
 #  репозитория регистрации: python tools/check_form.py (код выхода 1 — расхождение). entry k27_<имя> — не Google: без entry apply.js прячет поле.
 form:
   google_form: "https://t.me/Kazbegi_Retreat_bot"   # запасной путь на экране ошибки и без JavaScript (Google-форма 2026 закрыта)
-  enabled: false               # false — анкету можно посмотреть, но заявки не отправляются (черновик). true — принимаем заявки
-  endpoint: ""                 # адрес приёмника заявок (наш сервер). Пусто, пока приём не открыт
+  enabled: true                # true — принимаем заявки (запуск регистрации 01.12.2026)
+  endpoint: "https://reg.eisenlab.dev/apply"  # адрес приёмника заявок (наш сервер)
   draft_key: "retreat-apply-kazbegi-2027.1"   # черновики анкеты 2026 года не подтягиваются
   kicker: { ru: "Анкета участника", en: "Application" }
   title: { ru: "Заявка *на ретрит*", en: "Apply for *the retreat*" }
