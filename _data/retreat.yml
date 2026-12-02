@@ -724,14 +724,15 @@ form:
           required: true
           show_if: { name: inBlock, value: "да" }
           label: { ru: "Какая категория номера?", en: "Which room category?" }
+          hint: { ru: "Standard — наш групповой блок: бронируем сразу, по групповой цене. Executive и Signature в блок не входят: просим у отеля по запросу, если у него будут свободные, — по официальной цене отеля, без групповой скидки. Пока отель не ответил, номер не гарантирован; мы напишем, и можно будет подождать или выбрать Standard.", en: "Standard is our group block: we book it straight away at the group rate. Executive and Signature are not in the block: we ask the hotel on request, if it has any free, at the hotel’s official price with no group discount. Until the hotel answers, the room is not guaranteed; we will write to you, and you can wait or choose Standard." }
           options:
             - { v: "Standard King, вид на лес", en: "Standard King, forest view" }
             - { v: "Standard Twin, вид на лес", en: "Standard Twin, forest view" }
             - { v: "Standard King, вид на горы", en: "Standard King, mountain view" }
-            - { v: "Executive King, вид на лес", en: "Executive King, forest view" }
-            - { v: "Executive King, вид на горы", en: "Executive King, mountain view" }
-            - { v: "Signature King, вид на лес", en: "Signature King, forest view" }
-            - { v: "Signature King, вид на горы", en: "Signature King, mountain view" }
+            - { v: "Executive King, вид на лес", ru: "Executive King, вид на лес — не в блоке, по запросу", en: "Executive King, forest view — not in the block, on request" }
+            - { v: "Executive King, вид на горы", ru: "Executive King, вид на горы — не в блоке, по запросу", en: "Executive King, mountain view — not in the block, on request" }
+            - { v: "Signature King, вид на лес", ru: "Signature King, вид на лес — не в блоке, по запросу", en: "Signature King, forest view — not in the block, on request" }
+            - { v: "Signature King, вид на горы", ru: "Signature King, вид на горы — не в блоке, по запросу", en: "Signature King, mountain view — not in the block, on request" }
         - { name: roommateName, entry: "k27_roommateName", type: text, required: true, show_if: { name: shared, value: "да" }, label: { ru: "С кем вы будете жить?", en: "Who will you share with?" }, hint: { ru: "Имя и фамилия соседа — как в загранпаспорте. Если ещё не знаете с кем — напишите «пока не знаю»", en: "Your roommate’s first and last name, exactly as in their passport. If you don’t know yet, write “not yet”" } }
         - { name: extraBed, entry: "k27_extraBed", type: radio, options: yes_no, show_if: { name: inBlock, value: "да" }, label: { ru: "Нужна дополнительная кровать (10 $ за ночь плюс НДС 18%)?", en: "Do you need an extra bed ($10 per night plus 18% VAT)?" } }
         - { name: child, entry: "k27_child", type: textarea, show_if: { name: inBlock, value: "да" }, label: { ru: "Вы будете жить в Rooms с ребёнком?", en: "Will a child stay with you at Rooms?" }, hint: { ru: "Если да — сколько детей и сколько им лет. На практиках дети не присутствуют; присмотра организаторы не организуют", en: "If so, how many children and their ages. Children do not attend the sessions; the organisers do not provide childcare" } }
