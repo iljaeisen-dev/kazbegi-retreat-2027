@@ -297,6 +297,8 @@ rooms:
   currency: "$"
   vat: 18                      # НДС, % — цены с НДС сайт считает сам
   price_label: { ru: "групповой тариф, за номер за ночь", en: "group rate, per room per night" }
+  price_head: { ru: "за номер за ночь", en: "per room per night" }      # строка-заголовок над ценами в карточке номера (Илья 02.12: неясно, какая цена за одного, какая за двоих)
+  price_cols: { ru: "1 гость / 2 гостя", en: "1 guest / 2 guests" }
   categories:                  # single / double — цена за ночь для одного / двоих без НДС (пусто — «уточняется»); url — страница номера на сайте отеля
     - name: "Standard"
       type: { ru: "King или Twin", en: "King or Twin" }
@@ -313,16 +315,16 @@ rooms:
       url: "https://roomshotels.com/locations/kazbegi#rooms"
       photo: { src: "room-executive.webp", alt: { ru: "Номер Executive", en: "Executive room" } }
       variants:
-        - { name: { ru: "King · вид на лес", en: "King · forest view" }, single: 195, double: 215 }
-        - { name: { ru: "King · вид на горы", en: "King · mountain view" }, single: 205, double: 225 }
+        - { name: { ru: "King · вид на лес", en: "King · forest view" }, single: "", double: "" }
+        - { name: { ru: "King · вид на горы", en: "King · mountain view" }, single: "", double: "" }
     - name: "Signature"
       type: { ru: "просторный, с ванной", en: "spacious, with a bathtub" }
       text: { ru: "Большой номер с ванной и видом с террасы. Этих номеров нет в групповом блоке: бронируем по запросу, если у отеля будут свободные, — наличие и цену подтвердим отдельно.", en: "A large room with a bathtub and a terrace view. These rooms are not in our group block: we book them on request if the hotel has any free, and confirm availability and price separately." }
       url: "https://roomshotels.com/locations/kazbegi#rooms"
       photo: { src: "room-signature.webp", alt: { ru: "Номер Signature", en: "Signature room" } }
       variants:
-        - { name: { ru: "King · вид на лес", en: "King · forest view" }, single: 290, double: 310 }
-        - { name: { ru: "King · вид на горы", en: "King · mountain view" }, single: 305, double: 325 }
+        - { name: { ru: "King · вид на лес", en: "King · forest view" }, single: "", double: "" }
+        - { name: { ru: "King · вид на горы", en: "King · mountain view" }, single: "", double: "" }
   price_note:                  # «до 37 %» = группа vs Booking «free cancel», замер 09.10.2026 (01-rooms-venue/public-vs-group-prices); Илья 25.11: брать максимум
     ru: "Цены в карточках — групповой тариф ретрита, а не цены с сайта отеля: до 37 % ниже открытых цен на те же даты. В долларах, за номер за ночь, завтрак включён: первая цифра — для одного гостя, вторая — для двоих. Официальные ночи ретрита — с {checkin} по {checkout} ({nights} ночей), дополнительные ночи до и после — по тем же ценам."
     en: "The prices on the cards are the retreat group rate, not the hotel website’s prices — up to 37% below the public prices for the same dates. In US dollars, per room per night, breakfast included: the first figure is for one guest, the second for two. The official retreat nights are {checkin} to {checkout} ({nights} nights); extra nights before and after are at the same rates."

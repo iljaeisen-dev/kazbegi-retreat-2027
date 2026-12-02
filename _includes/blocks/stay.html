@@ -32,7 +32,7 @@
                 {%- if c_min != 999999 -%}
                 <b><span lang="ru">от {{ c_min }}&nbsp;{{ Rm.currency }}</span><span lang="en">from {{ Rm.currency }}{{ c_min }}</span></b>{% include t.html v=Rm.price_label %}
                 {%- else -%}
-                <b class="room__tbd"><span lang="ru">цена уточняется</span><span lang="en">price tbc</span></b>
+                <b class="room__tbd"><span lang="ru">цена по запросу</span><span lang="en">price on request</span></b>
                 {%- endif -%}
               </div>
             </div>
@@ -41,6 +41,12 @@
             {%- endif %}
             {%- if c.variants %}
             <ul class="room__variants">
+              {%- if c_min != 999999 %}
+              <li class="room__vhead">
+                <span>{% include t.html v=Rm.price_head %}</span>
+                <span>{% include t.html v=Rm.price_cols %}</span>
+              </li>
+              {%- endif %}
               {%- for v in c.variants %}
               <li>
                 <span class="room__vname">{% include t.html v=v.name %}</span>
@@ -53,7 +59,7 @@
                   {%- endif %}
                 </span>
                 {%- else %}
-                <span class="room__vprice"><span class="tbd"><span lang="ru">уточняется</span><span lang="en">tbc</span></span></span>
+                <span class="room__vprice"><span class="tbd"><span lang="ru">по запросу</span><span lang="en">on request</span></span></span>
                 {%- endif %}
               </li>
               {%- endfor %}

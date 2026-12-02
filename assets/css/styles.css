@@ -1933,6 +1933,8 @@ h2.gallery__title { font-size: clamp(22px, 2vw, 28px); }
 /* Room categories: variants with prices for one / two guests and with VAT */
 .room__variants { list-style: none; margin: 0; padding: 0 clamp(18px, 2vw, 24px); }
 .room__variants li { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 10px 0; border-top: 1px solid var(--line); font-size: 14px; }
+.room__variants li.room__vhead { padding: 8px 0 6px; font-size: 12px; color: var(--ink-soft); letter-spacing: .02em; }
+.room__vhead span:last-child { text-align: right; white-space: nowrap; }
 .room__vname { color: var(--ink-soft); }
 .room__vprice { display: grid; justify-items: end; text-align: right; white-space: nowrap; }
 .room__vprice b { color: var(--ink); font-size: 15px; font-weight: 600; }
@@ -1991,6 +1993,8 @@ h2.gallery__title { font-size: clamp(22px, 2vw, 28px); }
 @media (max-width: 600px) {
   .days--intensive { grid-template-columns: minmax(0, 1fr); }
   .room__variants li { flex-wrap: wrap; }
+  .room__price { white-space: normal; min-width: 0; }   /* phone: the label under the price wrapped off the card */
+  .room__price b { white-space: nowrap; }
 }
 
 /* Large screens (1440–1920 px): calmer sizes and spacing */
