@@ -309,7 +309,7 @@ rooms:
         - { name: { ru: "King · вид на горы", en: "King · mountain view" }, single: 175, double: 195 }
     - name: "Executive"
       type: { ru: "для долгого проживания", en: "made for longer stays" }
-      text: { ru: "Просторнее, ванная из натурального дерева с тропическим душем.", en: "More spacious, with a natural-wood bathroom and a rainfall shower." }
+      text: { ru: "Просторнее, ванная из натурального дерева с тропическим душем. Этих номеров нет в групповом блоке: бронируем по запросу, если у отеля будут свободные, — наличие и цену подтвердим отдельно.", en: "More spacious, with a natural-wood bathroom and a rainfall shower. These rooms are not in our group block: we book them on request if the hotel has any free, and confirm availability and price separately." }
       url: "https://roomshotels.com/locations/kazbegi#rooms"
       photo: { src: "room-executive.webp", alt: { ru: "Номер Executive", en: "Executive room" } }
       variants:
@@ -317,7 +317,7 @@ rooms:
         - { name: { ru: "King · вид на горы", en: "King · mountain view" }, single: 205, double: 225 }
     - name: "Signature"
       type: { ru: "просторный, с ванной", en: "spacious, with a bathtub" }
-      text: { ru: "Большой номер с ванной и видом с террасы.", en: "A large room with a bathtub and a terrace view." }
+      text: { ru: "Большой номер с ванной и видом с террасы. Этих номеров нет в групповом блоке: бронируем по запросу, если у отеля будут свободные, — наличие и цену подтвердим отдельно.", en: "A large room with a bathtub and a terrace view. These rooms are not in our group block: we book them on request if the hotel has any free, and confirm availability and price separately." }
       url: "https://roomshotels.com/locations/kazbegi#rooms"
       photo: { src: "room-signature.webp", alt: { ru: "Номер Signature", en: "Signature room" } }
       variants:
