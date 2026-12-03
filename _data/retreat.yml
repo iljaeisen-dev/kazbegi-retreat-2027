@@ -631,7 +631,7 @@ footer:
 #  Анкета 2027 без Google-формы. Имена полей, варианты (v), show_if и тексты согласий сверяются с form_schema.py
 #  репозитория регистрации: python tools/check_form.py (код выхода 1 — расхождение). entry k27_<имя> — не Google: без entry apply.js прячет поле.
 form:
-  google_form: "https://t.me/Kazbegi_Retreat_bot"   # запасной путь на экране ошибки и без JavaScript (Google-форма 2026 закрыта)
+  google_form: "https://t.me/Kazbegi_Retreat_bot"   # запасной путь без JavaScript = Telegram-бот (Google-форма 2026 закрыта; на экране ошибки — бот и почта из site)
   enabled: true                # true — принимаем заявки (запуск регистрации 01.12.2026)
   endpoint: "https://reg.eisenlab.dev/apply"  # адрес приёмника заявок (наш сервер)
   draft_key: "retreat-apply-kazbegi-2027.1"   # черновики анкеты 2026 года не подтягиваются
